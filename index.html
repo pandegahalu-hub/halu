@@ -124,6 +124,13 @@ body{
 .nav button{display:none!important}.nav button[data-page="dashboard"],.nav button[data-page="daily"],.nav button[data-create],.nav button[data-page="tasks"],.nav button[data-page="settings"]{display:flex!important}
 .nav{display:flex;align-items:center;justify-content:space-around;gap:2px}.nav button{flex:1;min-width:0;align-items:center;justify-content:center;gap:3px;padding:5px 1px!important;border-radius:16px!important;color:#85899a!important}.nav button span:last-child{display:block!important;font-size:9px;font-weight:600;white-space:nowrap}.nav button i{width:23px;height:23px}.nav button i svg{width:21px;height:21px}.nav button.active{background:transparent!important;color:#6659e8!important}.nav button[data-create]{display:flex!important;flex:0 0 55px!important;margin-top:-22px!important;padding:7px 4px!important;background:linear-gradient(145deg,#8d72ff,#624ce8)!important;color:white!important;border:3px solid rgba(255,255,255,.92)!important;border-radius:19px!important;box-shadow:0 6px 17px #7058df55!important}.nav button[data-create] i{width:25px;height:25px}.nav button[data-create] span{font-size:8px!important;color:white}
 }
+@media(max-width:720px){
+.nav button[data-page="dashboard"] span:last-child,.nav button[data-page="daily"] span:last-child,.nav button[data-page="tasks"] span:last-child,.nav button[data-page="settings"] span:last-child{font-size:0!important}
+.nav button[data-page="dashboard"] span:last-child:after{content:"Home";font-size:9px}
+.nav button[data-page="daily"] span:last-child:after{content:"Search";font-size:9px}
+.nav button[data-page="tasks"] span:last-child:after{content:"Inbox";font-size:9px}
+.nav button[data-page="settings"] span:last-child:after{content:"Profile";font-size:9px}
+}
 @media(max-width:420px){.feature-grid{grid-template-rows:132px 132px 160px}.feature-card{padding:12px}.feature-large{padding:17px}.feature-icon{width:29px;height:29px;margin-bottom:7px}.feature-card h3{font-size:13px}.feature-large h3{font-size:18px}.feature-number{font-size:44px}}
 </style></head><body><div class="shell">
 <aside class="side"><div class="logo"><b class="brandmark"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18V9.5A2.5 2.5 0 0 1 9.5 7H17"/><path d="M7 18h8.5A2.5 2.5 0 0 0 18 15.5V7"/><path d="M11 12h2"/></svg></b><span>ruang.</span></div><div class="caption">WORKSPACE</div><nav class="nav" id="nav">
